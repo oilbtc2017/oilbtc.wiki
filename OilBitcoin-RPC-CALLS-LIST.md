@@ -1,4 +1,4 @@
-<h2>OilBitcoin API call list (as of version 0.8.0)</h2>
+<h2>OilBitcoin API call list </h2>
 
 Note: up-to-date API reference .
 
@@ -19,7 +19,7 @@ Required arguments are denoted inside  and  Optional arguments are inside [ and 
 <th> Command </th>
 <th> Parameters </th>
 <th> Description </th>
-<th> Requires unlocked wallet? (v0.4.0+)
+<th> Requires unlocked wallet? 
 </th></tr>
 <tr>
 <td width="25%"> addmultisigaddress </td>
@@ -30,7 +30,7 @@ Required arguments are denoted inside  and  Optional arguments are inside [ and 
 <tr>
 <td> addnode </td>
 <td> node add/remove/onetry </td>
-<td> <b>version 0.8</b> Attempts add or remove node from the addnode list or try a connection to node once. </td>
+<td>  Attempts add or remove node from the addnode list or try a connection to node once. </td>
 <td> N
 </td></tr>
 <tr>
@@ -48,13 +48,13 @@ Required arguments are denoted inside  and  Optional arguments are inside [ and 
 <tr>
 <td> createrawtransaction </td>
 <td> [{"txid":txid,"vout":n},...] {address:amount,...} </td>
-<td> <b>version 0.7</b> Creates a <a href="/wiki/Raw_Transactions" title="Raw Transactions">raw transaction</a> spending given inputs. </td>
+<td>  Creates a raw transaction spending given inputs. </td>
 <td> N
 </td></tr>
 <tr>
 <td> decoderawtransaction </td>
 <td> hex string </td>
-<td> <b>version 0.7</b> Produces a human-readable JSON object for a <a href="/wiki/Raw_Transactions" title="Raw Transactions">raw transaction</a>. </td>
+<td>  Produces a human-readable JSON object for a raw transaction. </td>
 <td> N
 </td></tr>
 <tr>
@@ -66,7 +66,7 @@ Required arguments are denoted inside  and  Optional arguments are inside [ and 
 <tr>
 <td> dumpwallet </td>
 <td> filename </td>
-<td> <b>version 0.13.0</b> Exports all wallet private keys to file </td>
+<td>  Exports all wallet private keys to file </td>
 <td> Y
 </td></tr>
 <tr>
@@ -90,7 +90,7 @@ Required arguments are denoted inside  and  Optional arguments are inside [ and 
 <tr>
 <td> getaddednodeinfo </td>
 <td> dns [node] </td>
-<td> <b>version 0.8</b> Returns information about the given added node, or all added nodes
+<td> Returns information about the given added node, or all added nodes
 <p>(note that onetry addnodes are not listed here)
 If dns is false, only a list of added nodes will be provided,
 otherwise connected information will also be available.
@@ -111,7 +111,7 @@ otherwise connected information will also be available.
 <tr>
 <td> getbestblockhash </td>
 <td> </td>
-<td> <b>version 0.9</b> Returns the hash of the best (tip) block in the longest block chain. </td>
+<td> Returns the hash of the best (tip) block in the longest block chain. </td>
 <td> N
 </td></tr>
 <tr>
@@ -129,19 +129,19 @@ otherwise connected information will also be available.
 <tr>
 <td> getblockhash </td>
 <td> index </td>
-<td> Returns hash of block in best-block-chain at index; index 0 is the <a href="/wiki/Genesis_block" title="Genesis block">genesis block</a> </td>
+<td> Returns hash of block in best-block-chain at index; index 0 is the genesis block </td>
 <td> N
 </td></tr>
 <tr>
 <td> getblocknumber </td>
 <td> </td>
-<td> <b>Deprecated</b>. <b>Removed in version 0.7</b>. Use getblockcount. </td>
+<td> <b>Deprecated</b>. Use getblockcount. </td>
 <td> N
 </td></tr>
 <tr>
 <td> getblocktemplate </td>
 <td> [params] </td>
-<td> Returns data needed to construct a block to work on. See <a href="/wiki/BIP_0022" title="BIP 0022"> BIP_0022</a> for more info on params.</td>
+<td> Returns data needed to construct a block to work on. See  BIP_0022 for more info on params.</td>
 <td> N
 </td></tr>
 <tr>
@@ -206,31 +206,31 @@ otherwise connected information will also be available.
 <tr>
 <td> getpeerinfo </td>
 <td> </td>
-<td> <b>version 0.7</b> Returns data about each connected node. </td>
+<td>  Returns data about each connected node. </td>
 <td> N
 </td></tr>
 <tr>
 <td> getrawchangeaddress </td>
 <td> [account]</td>
-<td> <b>version 0.9</b> Returns a new Bitcoin address, for receiving change. This is for use with raw transactions, NOT normal use. </td>
+<td>  Returns a new Bitcoin address, for receiving change. This is for use with raw transactions, NOT normal use. </td>
 <td> N
 </td></tr>
 <tr>
 <td> getrawmempool </td>
 <td> </td>
-<td> <b>version 0.7</b> Returns all transaction ids in memory pool </td>
+<td>  Returns all transaction ids in memory pool </td>
 <td> N
 </td></tr>
 <tr>
 <td> getrawtransaction </td>
 <td> txid [verbose=0] </td>
-<td> <b>version 0.7</b> Returns <a href="/wiki/Raw_Transactions" title="Raw Transactions">raw transaction</a> representation for given transaction id. </td>
+<td>  Returns  representation for given transaction id. </td>
 <td> N
 </td></tr>
 <tr>
 <td> getreceivedbyaccount </td>
 <td> [account] [minconf=1] </td>
-<td> Returns the total amount received by addresses with [account] in transactions with at least [minconf] confirmations. If [account] not provided return will include all transactions to all accounts. (version 0.3.24) </td>
+<td> Returns the total amount received by addresses with [account] in transactions with at least [minconf] confirmations. If [account] not provided return will include all transactions to all accounts.  </td>
 <td> N
 </td></tr>
 <tr>
@@ -246,7 +246,7 @@ otherwise connected information will also be available.
 <ul><li> "amount": total amount of the transaction</li>
 <li> "confirmations": number of confirmations of the transaction</li>
 <li> "txid": the transaction ID</li>
-<li> "time": time associated with the transaction<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup>.</li>
+<li> "time": time associated with the transaction[1]</li>
 <li> "details" - An array of objects containing:
 <ul><li> "account"</li>
 <li> "address"</li>
@@ -269,7 +269,7 @@ otherwise connected information will also be available.
 <td> N
 </td></tr>
 <tr>
-<td> <a href="/wiki/Getwork" title="Getwork">getwork</a> </td>
+<td> getwork
 <td> [data] </td>
 <td> If [data] is not specified, returns formatted hash data to work on:
 <ul><li> "midstate": precomputed hash state after hashing the first half of the data</li>
@@ -290,7 +290,7 @@ otherwise connected information will also be available.
 <tr>
 <td> importprivkey </td>
 <td> bitcoinprivkey [label] [rescan=true]</td>
-<td> Adds a private key (as returned by dumpprivkey) to your wallet. This may take a while, as a <a href="/wiki/How_to_import_private_keys#Import_Private_key.28s.29" title="How to import private keys">rescan</a> is done, looking for existing transactions. <b>Optional [rescan] parameter added in 0.8.0.</b> Note: There's no need to import public key, as in <a href="/wiki/Elliptic_Curve_Digital_Signature_Algorithm" title="Elliptic Curve Digital Signature Algorithm">ECDSA</a> (unlike RSA) this can be computed from private key. </td>
+<td> Adds a private key (as returned by dumpprivkey) to your wallet. This may take a while, as a rescan is done, looking for existing transactions. <b>Optional [rescan] parameter added in 0.8.0.</b> Note: There's no need to import public key, as in ECDSA (unlike RSA) this can be computed from private key. </td>
 <td> Y
 </td></tr>
 <tr>
@@ -314,7 +314,7 @@ otherwise connected information will also be available.
 <tr>
 <td> listaddressgroupings </td>
 <td> </td>
-<td> <b>version 0.7</b> Returns all addresses in the wallet and info used for coincontrol. </td>
+<td>  Returns all addresses in the wallet and info used for coincontrol. </td>
 <td> N
 </td></tr>
 <tr>
@@ -343,7 +343,7 @@ otherwise connected information will also be available.
 <tr>
 <td> listsinceblock </td>
 <td> [blockhash] [target-confirmations] </td>
-<td> Get all transactions in blocks since block [blockhash], or all transactions if omitted. [target-confirmations] intentionally <b>does not</b> affect the list of returned transactions, but only affects the returned "lastblock" value.<a rel="nofollow" class="external autonumber" href="https://github.com/bitcoin/bitcoin/pull/199#issuecomment-1514952">[1]</a> </td>
+<td> Get all transactions in blocks since block [blockhash], or all transactions if omitted. [target-confirmations] intentionally <b>does not</b> affect the list of returned transactions, but only affects the returned "lastblock" value </td>
 <td> N
 </td></tr>
 <tr>
@@ -356,18 +356,18 @@ otherwise connected information will also be available.
 <tr>
 <td> listunspent </td>
 <td> [minconf=1] [maxconf=999999] </td>
-<td> <b>version 0.7</b> Returns array of unspent transaction inputs in the wallet. </td>
+<td>  Returns array of unspent transaction inputs in the wallet. </td>
 <td> N
 </td></tr>
 <tr>
 <td> listlockunspent </td>
 <td> </td>
-<td> <b>version 0.8</b> Returns list of temporarily unspendable outputs
+<td>  Returns list of temporarily unspendable outputs
 </td></tr>
 <tr>
 <td> lockunspent </td>
 <td> unlock? [array-of-objects] </td>
-<td> <b>version 0.8</b> Updates list of temporarily unspendable outputs
+<td>  Updates list of temporarily unspendable outputs
 </td></tr>
 <tr>
 <td> move </td>
@@ -390,7 +390,7 @@ otherwise connected information will also be available.
 <tr>
 <td> sendrawtransaction </td>
 <td> hexstring </td>
-<td> <b>version 0.7</b> Submits <a href="/wiki/Raw_Transactions" title="Raw Transactions">raw transaction</a> (serialized, hex-encoded) to local node and network. </td>
+<td>  Submits  (serialized, hex-encoded) to local node and network. </td>
 <td> N
 </td></tr>
 <tr>
@@ -426,7 +426,7 @@ otherwise connected information will also be available.
 <tr>
 <td> signrawtransaction </td>
 <td> hexstring [{"txid":txid,"vout":n,<br>"scriptPubKey":hex},...] [privatekey1,...] </td>
-<td> <b>version 0.7</b> Adds signatures to a <a href="/wiki/Raw_Transactions" title="Raw Transactions">raw transaction</a> and returns the resulting raw transaction. </td>
+<td>  Adds signatures to a raw transaction and returns the resulting raw transaction. </td>
 <td> Y/N
 </td></tr>
 <tr>
