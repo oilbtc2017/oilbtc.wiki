@@ -483,6 +483,11 @@ otherwise connected information will also be available.
 <td> run node to posming :if node is mining return "satrtming":fale. </td>
 <td> Y
 </td></tr>
+<td> stopPosMining </td>
+<td>  </td>
+<td> stop to posming :if stop mining successed return "stopMing":true </td>
+<td> N
+</td></tr>
 <td> generatepos </td>
 <td>  </td>
 <td> generate posblock :if mining successed ,then return blockhash. if failed,then return nothing. </td>
