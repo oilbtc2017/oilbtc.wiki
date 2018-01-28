@@ -488,6 +488,7 @@ otherwise connected information will also be available.
 <td> stop to posming :if stop mining successed return "stopMing":true </td>
 <td> N
 </td></tr>
+<tr>
 <td> generatepos </td>
 <td>  </td>
 <td> generate posblock :if mining successed ,then return blockhash. if failed,then return nothing. </td>
