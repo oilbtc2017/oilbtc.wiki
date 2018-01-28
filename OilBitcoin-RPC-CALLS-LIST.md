@@ -157,12 +157,6 @@ otherwise connected information will also be available.
 <td> N
 </td></tr>
 <tr>
-<td> getgenerate </td>
-<td> </td>
-<td> Returns true or false whether bitcoind is currently generating hashes </td>
-<td> N
-</td></tr>
-<tr>
 <td> gethashespersec </td>
 <td> </td>
 <td> Returns a recent hashes per second performance measurement while generating. </td>
